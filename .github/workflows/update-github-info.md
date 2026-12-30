@@ -22,7 +22,7 @@ network:
     - awesome-copilot.github.com
 engine:
   id: copilot
-  copilot-sdk: true
+  
 ---
 
 # Update Mona's GitHub Info website
